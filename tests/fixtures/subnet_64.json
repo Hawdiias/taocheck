@@ -1,0 +1,2093 @@
+{
+ "id": 64,
+ "name": "Chutes",
+ "symbol": "\u0634",
+ "owner": "5FRYKhbmfXPDoHdUUDMx27E3HuMvAzwjzFMMq3rNurUhAyS9",
+ "registered_at": "2024-12-21T16:53:12Z",
+ "identity": {
+  "name": "Chutes",
+  "url": "https://chutes.ai",
+  "github": "https://github.com/chutesai/chutes",
+  "image": "https://api.taoswap.org/static/identities/subnets/64.png",
+  "image_thumb": "https://api.taoswap.org/static/identities/thumbs/subnets/64.png.webp",
+  "discord": "https://discord.gg/chutes",
+  "description": "Breakthrough Serverless Compute for AI, At Scale.",
+  "x_id": "chutes_ai"
+ },
+ "price": 0.056808595,
+ "price_evolution_h_24": 0.26976605395988684,
+ "price_evolution_d_7": -2.0719407554547917,
+ "price_evolution_d_30": -7.914504031802416,
+ "root_in_pool": 186481.009829129,
+ "alpha_in_pool": 3282619.6927384,
+ "depth_down_2pct": 1874.2285713597184,
+ "volume_24h": 488.706206016,
+ "market_cap": 340655.03994145355,
+ "emission_percent": 6.702907218841897,
+ "emission_miner_burn": 0.0,
+ "emission_is_enabled": true,
+ "active_miners": 15,
+ "holders_count": 11889,
+ "hhi_normalized": 0.018435297787878797,
+ "top10_share": 0.32953622998780363,
+ "nakamoto_coefficient": 33,
+ "concentration_measured": true,
+ "dereg": {
+  "is_immune": false,
+  "immunity_end_block": 4963295,
+  "immunity_ends_at": null,
+  "prune_rank": 113,
+  "started": true,
+  "risk_level": "low"
+ },
+ "neurons": [
+  {
+   "uid": 0,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 1,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 1026805.839100034,
+   "incentive": 0.0,
+   "emission": 40.938723853
+  },
+  {
+   "uid": 2,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 3,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 4,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 5,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 6,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 12554.030085049,
+   "incentive": 0.0,
+   "emission": 0.497297732
+  },
+  {
+   "uid": 7,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 8,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.04979018844892042,
+   "emission": 7.349197123
+  },
+  {
+   "uid": 9,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 10,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 11,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 12,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 13,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 14,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.10460059510185397,
+   "emission": 15.44120615
+  },
+  {
+   "uid": 15,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 16,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 17,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 18,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 19,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 20,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 21,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 2419.406678221,
+   "incentive": 0.11499198901350423,
+   "emission": 16.973117998
+  },
+  {
+   "uid": 22,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 23,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 24,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 25,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 26,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 6.0267e-05,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 27,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 28,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 29,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 1427.150682614,
+   "incentive": 0.01394674601358053,
+   "emission": 2.05870715
+  },
+  {
+   "uid": 30,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 31,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 32,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 33,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 34,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 35,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 36,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 37,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 38,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.314350838,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 39,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 40,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 41,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 42,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 43,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 44,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 45,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 46,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 331247.720220663,
+   "incentive": 0.0,
+   "emission": 13.189761235
+  },
+  {
+   "uid": 47,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 48,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 49,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 50,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 51,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 52,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.10237277790493629,
+   "emission": 15.110331589
+  },
+  {
+   "uid": 53,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 54,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 55,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 56,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 57,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 58,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 59,
+   "type": "owner",
+   "is_validator": true,
+   "stake": 852676.051041015,
+   "incentive": 0.0,
+   "emission": 33.945214089
+  },
+  {
+   "uid": 60,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 61,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 291401.885212081,
+   "incentive": 0.0,
+   "emission": 11.624583723
+  },
+  {
+   "uid": 62,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 63,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 64,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 65,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 66,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.814027248,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 67,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 68,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 69,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 70,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.001861414,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 71,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 46901.912509705,
+   "incentive": 0.0,
+   "emission": 1.867998423
+  },
+  {
+   "uid": 72,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 26.3013395,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 73,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 1820.338586798,
+   "incentive": 0.04490730144197757,
+   "emission": 6.629198809
+  },
+  {
+   "uid": 74,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 75,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 76,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 1074.054858044,
+   "incentive": 0.020996414129854278,
+   "emission": 3.100973542
+  },
+  {
+   "uid": 77,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 78,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 79,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 80,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 81,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 82,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 2589.835424883,
+   "incentive": 0.02136263065537499,
+   "emission": 3.153458045
+  },
+  {
+   "uid": 83,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 84,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 12889.21539461,
+   "incentive": 0.0,
+   "emission": 0.513377031
+  },
+  {
+   "uid": 85,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 86,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 87,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 88,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 89,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 90,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 91,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 92,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 3.48115681,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 93,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 94,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 95,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 96,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 97,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.615971286,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 98,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 99,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 100,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 101,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 102,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 103,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 104,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 105,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 106,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 107,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 108,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 109,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 110,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 18.283584727,
+   "incentive": 0.01283283741512169,
+   "emission": 1.894260023
+  },
+  {
+   "uid": 111,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 112,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 113,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 114,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 115,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 116,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 117,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 118,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 119,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 120,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 121,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 122,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 1706.753836645,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 123,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 124,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 125,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0251621271076524,
+   "emission": 3.714568893
+  },
+  {
+   "uid": 126,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 127,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 128,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 129,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 130,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 4.0722e-05,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 131,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 132,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 133,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 134,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 135,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 136,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 137,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 138,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 139,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 140,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 141,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 142,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 143,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 144,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 145,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 330.058847167,
+   "incentive": 0.08151369497215229,
+   "emission": 12.033294856
+  },
+  {
+   "uid": 146,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 147,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 21820.381113115,
+   "incentive": 0.0,
+   "emission": 0.868706433
+  },
+  {
+   "uid": 148,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 149,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 150,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 151,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 152,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 153,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 74.908217414,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 154,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 155,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 156,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 157,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 4.3974e-05,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 158,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 2321.989836361,
+   "incentive": 0.0,
+   "emission": 0.087663597
+  },
+  {
+   "uid": 159,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 160,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 161,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 162,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.101398862,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 163,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 10.183756707,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 164,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 165,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 166,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 167,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 168,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 169,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 170,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 171,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 172,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 173,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 174,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 175,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 176,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 177,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 178,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.705164009,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 179,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 180,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 181,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 182,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 183,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 26.379932159,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 184,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 185,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 186,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 187,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 188,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 189,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 190,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 191,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 192,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 193,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 194,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 1636.626086165,
+   "incentive": 0.1325856412603952,
+   "emission": 19.569832632
+  },
+  {
+   "uid": 195,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 196,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 197,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 198,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 199,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 200,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 201,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 202,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 203,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 204,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 205,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 3420.352965374,
+   "incentive": 0.0,
+   "emission": 0.133595124
+  },
+  {
+   "uid": 206,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 207,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 74.547547104,
+   "incentive": 0.1265735866330968,
+   "emission": 18.682760255
+  },
+  {
+   "uid": 208,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 126.929887848,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 209,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 210,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 211,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 212,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 213,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 214,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 215,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 216,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.108614101,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 217,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 218,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 219,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 220,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 4820.521584662,
+   "incentive": 0.0,
+   "emission": 0.187276801
+  },
+  {
+   "uid": 221,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 222,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 223,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 224,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 225,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 32913.177493772,
+   "incentive": 0.0,
+   "emission": 1.309042048
+  },
+  {
+   "uid": 226,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 227,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 228,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 1518.512715887,
+   "incentive": 0.039719233997100784,
+   "emission": 5.86325048
+  },
+  {
+   "uid": 229,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.192439914,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 230,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 231,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 232,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 233,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 234,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 19276.010686687,
+   "incentive": 0.0,
+   "emission": 0.764451758
+  },
+  {
+   "uid": 235,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 9.683954372,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 236,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 237,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 238,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 239,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 240,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 2.116378855,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 241,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 242,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 243,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 244,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 245,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 246,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 247,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 248,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 249,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 250,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 251,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 252,
+   "type": "validator",
+   "is_validator": true,
+   "stake": 1047036.954667574,
+   "incentive": 0.0,
+   "emission": 41.673131485
+  },
+  {
+   "uid": 253,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  },
+  {
+   "uid": 254,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 3748.889487553,
+   "incentive": 0.10856794079499504,
+   "emission": 16.02666558
+  },
+  {
+   "uid": 255,
+   "type": "miner",
+   "is_validator": false,
+   "stake": 0.0,
+   "incentive": 0.0,
+   "emission": 0.0
+  }
+ ]
+}

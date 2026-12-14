@@ -1,0 +1,120 @@
+{
+ "netuid": 64,
+ "yields_as_of": "2026-12-13",
+ "results": [
+  {
+   "hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+   "uid": 252,
+   "stake": 1047036.954667574,
+   "take": 0.0,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5DU1dvXbvjVRs5omKrbZzLNB6ZL9uNnzQrS1H8MFcSdFS7ww",
+   "uid": 1,
+   "stake": 1026805.839100034,
+   "take": 0.0,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+   "uid": 59,
+   "stake": 852676.051041015,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5CAAxTpdKUAkQ28aYAPABGXxSGpAkQ6u8jQPwmg5mMaKpQ1C",
+   "uid": 46,
+   "stake": 331247.720220663,
+   "take": 17.9995422293431,
+   "vtrust": 0.9997558556496529
+  },
+  {
+   "hotkey": "5GRbxcRk3x7DqTsyi9ucGVsF43hrSLM7CXmiSWjr7UeKCdXc",
+   "uid": 61,
+   "stake": 291401.885212081,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5HTn5NcpCMabvHysyESrNirifM4GQqQJSnBT64kM7qCBas64",
+   "uid": 71,
+   "stake": 46901.912509705,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5GP7c3fFazW9GXK8Up3qgu2DJBk8inu4aK9TZy3RuoSWVCMi",
+   "uid": 225,
+   "stake": 32913.177493772,
+   "take": 0.09918364232852674,
+   "vtrust": 0.9999694819562066
+  },
+  {
+   "hotkey": "5DCM61YYX8kJoFaCytd8Cq9zncz2fvUQ3Xkht8ZfuMiWSL64",
+   "uid": 147,
+   "stake": 21820.381113115,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+   "uid": 234,
+   "stake": 19276.010686687,
+   "take": 0.9994659342336155,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5DUEMEBMP64qHfR8YKRBtNS338uegXdAqq4sDZN95Mi64MUV",
+   "uid": 84,
+   "stake": 12889.21539461,
+   "take": 5.999847409781033,
+   "vtrust": 0.9999237048905165
+  },
+  {
+   "hotkey": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+   "uid": 6,
+   "stake": 12554.030085049,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5GbxGHN38nvhzNyLd5eSinCniQjshEvpuhQVjantdgTfiEhN",
+   "uid": 220,
+   "stake": 4820.521584662,
+   "take": 0.0,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5FxupdBah7dBxJrpBD8iCWXpsriHac53uRifrsa4YX8w6468",
+   "uid": 205,
+   "stake": 3420.352965374,
+   "take": 1.3550011444266423,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5DqctMkKx7dQqYojkjvJhCxY8tqkEfWtJCJu3bd3K39VUiQB",
+   "uid": 158,
+   "stake": 2321.989836361,
+   "take": 17.9995422293431,
+   "vtrust": 0.9999847409781033
+  },
+  {
+   "hotkey": "5EZbAeRaexFFPmdFQTS3h7ojuJp6xZNu72Mm5jmALZEaaNpE",
+   "uid": 122,
+   "stake": 1706.753836645,
+   "take": 17.9995422293431,
+   "vtrust": 0.0
+  }
+ ],
+ "pagination": {
+  "page": 1,
+  "page_size": 100,
+  "total_count": 15,
+  "reachable_count": 15,
+  "total_pages": 1,
+  "has_next": false,
+  "has_previous": false
+ }
+}

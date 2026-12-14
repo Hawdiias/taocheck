@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taocheck"
+version = "0.1.0"
+description = "Bittensor subnet due-diligence & health checker — scored reports from free public data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "hawdiias" }]
+keywords = ["bittensor", "subnet", "due-diligence", "taoswap", "health-check"]
+dependencies = []
+
+[project.scripts]
+taocheck = "taocheck.cli:main"
+
+[tool.setuptools]
+packages = ["taocheck"]
